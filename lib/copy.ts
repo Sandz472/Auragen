@@ -278,7 +278,7 @@ export const footer = {
     contact: { title: 'Contact' },
   },
   bottom: {
-    rights: `© ${brand.founded} ${brand.legal}. All rights reserved.`,
+    rights: `© 2027 ${brand.legal}. All rights reserved.`,
     links: [
       { label: 'Privacy Policy', href: '/privacy' },
       { label: 'Terms', href: '/terms' },
